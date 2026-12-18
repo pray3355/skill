@@ -1,0 +1,17 @@
+# Hasil render dan frame sementara
+frames/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Dependensi dan cache
+node_modules/
+.cache/
+__pycache__/
+
+# Sistem operasi/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
