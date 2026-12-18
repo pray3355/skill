@@ -1,0 +1,23 @@
+# Brief film desa 3D
+
+- Judul:
+- Durasi target:
+- Format: 1080×1920, 24 fps
+- Bahasa:
+- Genre/suasana:
+- Aturan dunia:
+- Pelanggaran aturan:
+- Karakter utama:
+- Karakter pendukung:
+- Twist:
+- Benda penutup:
+- Lokasi wajib:
+- Motif visual berulang:
+- Suara narator:
+- Suara karakter:
+- Musik pembuka:
+- Musik klimaks:
+- Musik penutup:
+- Batas gaya yang disadari:
+- Suhu CPU maksimal: 96 °C
+- Contoh 10 detik yang akan diuji:
