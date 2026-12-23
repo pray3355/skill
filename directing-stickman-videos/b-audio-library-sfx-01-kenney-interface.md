@@ -1,0 +1,110 @@
+# Kenney Interface 音效与 UI 转场 / SFX per-item list
+
+逐项清单明细，入口见 [SFX-INDEX.md](skills/directing-stickman-videos/assets/b-audio-library/SFX-INDEX.md)；日常选音先用 `node scripts/audio-library.mjs search|list|show`（在已安装 skill 目录下）或 [catalog.json](skills/directing-stickman-videos/assets/b-audio-library/catalog.json)，不要整表读入。CC0 无强制署名；CC BY 3.0/4.0 须保留指定署名、许可链接与实际改动说明，见 [CREDITS.md](skills/directing-stickman-videos/assets/b-audio-library/CREDITS.md)。
+
+## kenney-interface (100 条)
+
+来源：[Kenney](https://kenney.nl/assets/interface-sounds)；许可与本地依据：[CC0-1.0](skills/directing-stickman-videos/assets/b-audio-library/licenses/CC0-1.0-legalcode.html.txt)（本节全部条目相同）。
+
+| ID / Listen | 类别 | 时长 |
+|---|---|---:|
+| [kenney-interface-back-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/back_001.ogg) | ui-feedback | 0.064s |
+| [kenney-interface-back-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/back_002.ogg) | ui-feedback | 0.070s |
+| [kenney-interface-back-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/back_003.ogg) | ui-feedback | 0.093s |
+| [kenney-interface-back-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/back_004.ogg) | ui-feedback | 0.073s |
+| [kenney-interface-bong-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/bong_001.ogg) | ui-feedback | 0.123s |
+| [kenney-interface-click-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/click_001.ogg) | ui-feedback | 0.100s |
+| [kenney-interface-click-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/click_002.ogg) | ui-feedback | 0.010s |
+| [kenney-interface-click-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/click_003.ogg) | ui-feedback | 0.010s |
+| [kenney-interface-click-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/click_004.ogg) | ui-feedback | 0.010s |
+| [kenney-interface-click-005](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/click_005.ogg) | ui-feedback | 0.010s |
+| [kenney-interface-close-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/close_001.ogg) | ui-transition | 0.148s |
+| [kenney-interface-close-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/close_002.ogg) | ui-transition | 0.314s |
+| [kenney-interface-close-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/close_003.ogg) | ui-transition | 0.314s |
+| [kenney-interface-close-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/close_004.ogg) | ui-transition | 0.323s |
+| [kenney-interface-confirmation-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/confirmation_001.ogg) | ui-feedback | 0.290s |
+| [kenney-interface-confirmation-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/confirmation_002.ogg) | ui-feedback | 0.539s |
+| [kenney-interface-confirmation-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/confirmation_003.ogg) | ui-feedback | 0.322s |
+| [kenney-interface-confirmation-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/confirmation_004.ogg) | ui-feedback | 0.490s |
+| [kenney-interface-drop-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/drop_001.ogg) | ui-feedback | 0.110s |
+| [kenney-interface-drop-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/drop_002.ogg) | ui-feedback | 0.191s |
+| [kenney-interface-drop-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/drop_003.ogg) | ui-feedback | 0.191s |
+| [kenney-interface-drop-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/drop_004.ogg) | ui-feedback | 0.287s |
+| [kenney-interface-error-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/error_001.ogg) | ui-feedback | 0.165s |
+| [kenney-interface-error-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/error_002.ogg) | ui-feedback | 0.165s |
+| [kenney-interface-error-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/error_003.ogg) | ui-feedback | 0.533s |
+| [kenney-interface-error-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/error_004.ogg) | ui-feedback | 0.103s |
+| [kenney-interface-error-005](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/error_005.ogg) | ui-feedback | 0.500s |
+| [kenney-interface-error-006](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/error_006.ogg) | ui-feedback | 0.500s |
+| [kenney-interface-error-007](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/error_007.ogg) | ui-feedback | 0.192s |
+| [kenney-interface-error-008](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/error_008.ogg) | ui-feedback | 0.139s |
+| [kenney-interface-glass-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/glass_001.ogg) | ui-feedback | 0.278s |
+| [kenney-interface-glass-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/glass_002.ogg) | ui-feedback | 0.125s |
+| [kenney-interface-glass-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/glass_003.ogg) | ui-feedback | 0.124s |
+| [kenney-interface-glass-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/glass_004.ogg) | ui-feedback | 0.692s |
+| [kenney-interface-glass-005](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/glass_005.ogg) | ui-feedback | 0.111s |
+| [kenney-interface-glass-006](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/glass_006.ogg) | ui-feedback | 0.111s |
+| [kenney-interface-glitch-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/glitch_001.ogg) | ui-transition | 0.020s |
+| [kenney-interface-glitch-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/glitch_002.ogg) | ui-transition | 0.030s |
+| [kenney-interface-glitch-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/glitch_003.ogg) | ui-transition | 0.010s |
+| [kenney-interface-glitch-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/glitch_004.ogg) | ui-transition | 0.023s |
+| [kenney-interface-maximize-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/maximize_001.ogg) | ui-transition | 0.258s |
+| [kenney-interface-maximize-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/maximize_002.ogg) | ui-transition | 0.258s |
+| [kenney-interface-maximize-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/maximize_003.ogg) | ui-transition | 0.212s |
+| [kenney-interface-maximize-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/maximize_004.ogg) | ui-transition | 0.418s |
+| [kenney-interface-maximize-005](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/maximize_005.ogg) | ui-transition | 0.526s |
+| [kenney-interface-maximize-006](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/maximize_006.ogg) | ui-transition | 0.380s |
+| [kenney-interface-maximize-007](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/maximize_007.ogg) | ui-transition | 0.186s |
+| [kenney-interface-maximize-008](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/maximize_008.ogg) | ui-transition | 0.225s |
+| [kenney-interface-maximize-009](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/maximize_009.ogg) | ui-transition | 0.225s |
+| [kenney-interface-minimize-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/minimize_001.ogg) | ui-transition | 0.258s |
+| [kenney-interface-minimize-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/minimize_002.ogg) | ui-transition | 0.258s |
+| [kenney-interface-minimize-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/minimize_003.ogg) | ui-transition | 0.212s |
+| [kenney-interface-minimize-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/minimize_004.ogg) | ui-transition | 0.418s |
+| [kenney-interface-minimize-005](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/minimize_005.ogg) | ui-transition | 0.526s |
+| [kenney-interface-minimize-006](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/minimize_006.ogg) | ui-transition | 0.380s |
+| [kenney-interface-minimize-007](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/minimize_007.ogg) | ui-transition | 0.186s |
+| [kenney-interface-minimize-008](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/minimize_008.ogg) | ui-transition | 0.225s |
+| [kenney-interface-minimize-009](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/minimize_009.ogg) | ui-transition | 0.225s |
+| [kenney-interface-open-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/open_001.ogg) | ui-transition | 0.148s |
+| [kenney-interface-open-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/open_002.ogg) | ui-transition | 0.314s |
+| [kenney-interface-open-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/open_003.ogg) | ui-transition | 0.314s |
+| [kenney-interface-open-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/open_004.ogg) | ui-transition | 0.323s |
+| [kenney-interface-pluck-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/pluck_001.ogg) | ui-feedback | 0.102s |
+| [kenney-interface-pluck-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/pluck_002.ogg) | ui-feedback | 0.165s |
+| [kenney-interface-question-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/question_001.ogg) | ui-feedback | 0.491s |
+| [kenney-interface-question-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/question_002.ogg) | ui-feedback | 0.333s |
+| [kenney-interface-question-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/question_003.ogg) | ui-feedback | 0.332s |
+| [kenney-interface-question-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/question_004.ogg) | ui-feedback | 0.332s |
+| [kenney-interface-scratch-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/scratch_001.ogg) | ui-feedback | 0.139s |
+| [kenney-interface-scratch-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/scratch_002.ogg) | ui-feedback | 0.139s |
+| [kenney-interface-scratch-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/scratch_003.ogg) | ui-feedback | 0.123s |
+| [kenney-interface-scratch-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/scratch_004.ogg) | ui-feedback | 0.325s |
+| [kenney-interface-scratch-005](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/scratch_005.ogg) | ui-feedback | 0.325s |
+| [kenney-interface-scroll-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/scroll_001.ogg) | ui-feedback | 1.000s |
+| [kenney-interface-scroll-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/scroll_002.ogg) | ui-feedback | 1.000s |
+| [kenney-interface-scroll-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/scroll_003.ogg) | ui-feedback | 1.000s |
+| [kenney-interface-scroll-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/scroll_004.ogg) | ui-feedback | 1.000s |
+| [kenney-interface-scroll-005](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/scroll_005.ogg) | ui-feedback | 1.000s |
+| [kenney-interface-select-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/select_001.ogg) | ui-feedback | 0.043s |
+| [kenney-interface-select-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/select_002.ogg) | ui-feedback | 0.043s |
+| [kenney-interface-select-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/select_003.ogg) | ui-feedback | 0.383s |
+| [kenney-interface-select-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/select_004.ogg) | ui-feedback | 0.383s |
+| [kenney-interface-select-005](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/select_005.ogg) | ui-feedback | 0.383s |
+| [kenney-interface-select-006](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/select_006.ogg) | ui-feedback | 1.944s |
+| [kenney-interface-select-007](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/select_007.ogg) | ui-feedback | 0.047s |
+| [kenney-interface-select-008](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/select_008.ogg) | ui-feedback | 0.047s |
+| [kenney-interface-switch-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/switch_001.ogg) | ui-feedback | 0.618s |
+| [kenney-interface-switch-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/switch_002.ogg) | ui-feedback | 0.611s |
+| [kenney-interface-switch-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/switch_003.ogg) | ui-feedback | 0.500s |
+| [kenney-interface-switch-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/switch_004.ogg) | ui-feedback | 0.500s |
+| [kenney-interface-switch-005](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/switch_005.ogg) | ui-feedback | 0.612s |
+| [kenney-interface-switch-006](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/switch_006.ogg) | ui-feedback | 0.611s |
+| [kenney-interface-switch-007](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/switch_007.ogg) | ui-feedback | 0.614s |
+| [kenney-interface-tick-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/tick_001.ogg) | ui-feedback | 0.023s |
+| [kenney-interface-tick-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/tick_002.ogg) | ui-feedback | 0.023s |
+| [kenney-interface-tick-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/tick_004.ogg) | ui-feedback | 0.055s |
+| [kenney-interface-toggle-001](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/toggle_001.ogg) | ui-feedback | 0.139s |
+| [kenney-interface-toggle-002](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/toggle_002.ogg) | ui-feedback | 0.139s |
+| [kenney-interface-toggle-003](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/toggle_003.ogg) | ui-feedback | 0.139s |
+| [kenney-interface-toggle-004](skills/directing-stickman-videos/assets/b-audio-library/audio/kenney-interface/toggle_004.ogg) | ui-feedback | 0.066s |
