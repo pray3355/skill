@@ -1,0 +1,5 @@
+name: "short-educational-videos"
+title: "Short Educational Videos"
+description: "Make short educational videos in a chosen style and format and deliver a timed script and storyboard in the same turn when video generation is unavailable."
+category: "Creation"
+include_in_prompt: true

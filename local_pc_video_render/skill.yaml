@@ -1,0 +1,68 @@
+name: local_pc_video_render
+title: 3D Video Render on the Chosen Host
+description: Plan, estimate, quality-check and revise a Blender, three.js or similar 3D video render, test or scene revision on the host chosen for the task, the user's PC or the VM, run headless one heavy job at a time, with observable progress checkpoints, verified install checks, conservative time ranges, a per-narration-beat visual check including background animal anatomy, ground cover, composition, relative scale and frame edges, and a delivery report checked against the production log.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:b6d60ccf-bb03-4d7f-a974-60740cd3db41
+  - message:assistant-msg-01a2603e-4ac4-73d2-85ba-338764021837
+  - message:assistant-msg-01a26044-ae95-7255-a917-f84d8c40703c
+  - message:ff06c08d-5e96-4eca-84ce-ea34adcd3446
+  - message:assistant-msg-01a26276-3745-7770-809f-0004cd9f47db
+  - message:assistant-msg-01a262ae-b45b-71f6-8a0c-296de9636e85
+  - message:assistant-msg-01a27a28-2a26-763f-a629-0ccb9d3bc7a1
+  - message:7d11ea4e-62e2-4aaf-ac76-4e6888d2305e
+  - message:7a1a0969-5c52-4609-82e2-6e1221b43e25
+  - message:7f5c6711-caac-4812-a003-7acb0d1a7b8f
+  - message:247b4e4c-f4b5-4d6a-a3c0-b9ed85126de9
+  - message:243faec4-84e3-4e56-aeb8-e4635221024e
+  - message:243317c3-fa9f-41ac-996b-13ef133ceff3
+  - message:19d41cf7-5a4d-4a81-9486-49ea354c3845
+  - message:da264e43-1a86-4cba-9a94-36f9dc884bd9
+  - message:97abdc1d-9dda-406c-8161-e4dfdba9ccc1
+  - message:bb826962-e0df-4d38-a035-faf345f2ffe2
+  - message:3fe682f4-cdb9-4948-8e81-5509f1a109da
+  - message:d5df9854-e95d-49d3-b3f8-dea0dd5dc11e
+  - message:8f947cc1-e8df-4583-aff1-896324096291
+  - message:16ffcf03-7817-4d1c-b202-2410e37f63ac
+  - message:17a28654-88ae-4fc8-88a0-714b96e4b3d9
+  - message:bb648575-094b-4b3a-966b-ab84283650cc
+  - message:b9cebb63-bab0-404c-9609-7cbc1ef67854
+  - message:assistant-msg-01a28a47-de29-7f1e-b103-8312910c93a3
+  - message:2e2cf958-57df-4082-9ff1-d4690999a68c
+  - message:6177a9e8-fe68-4e11-a578-fab85c354995
+  - message:assistant-msg-01a28ccb-320f-7f42-8c16-ffb831f2d890
+  - message:449cc744-f6d8-43f0-bfcb-4b4e2242a229
+  - message:assistant-msg-01a28cd6-7854-7c66-b49f-aa897c797771
+  - message:86514cd6-dea6-4e21-a51b-be06dd4d1073
+  - message:c845ff97-d768-46eb-af40-6712b61bfb5d
+  - message:5c4b48b8-1efe-4a9a-8de7-d881cf79c945
+  - message:2bc4e34d-20fd-4a40-a0b8-1ee0e790c74c
+  - message:ee0d0e97-7f75-427a-93d4-6aa7c569741f
+  - message:763ef59c-111c-47c9-9d44-d1c7d69c78b1
+  - message:33c33afc-c601-4e79-b942-f3ec007bffb8
+  - message:assistant-msg-01a28d2c-1346-78d1-8167-e4449363c773
+  - message:f00d6a86-54c7-49e3-93e1-f543c61ddbd7
+  - message:2947d336-3ccb-417a-b0e2-0950aec04d3f
+  - message:34571b8b-79e8-4d0e-8a0d-0fd61f241594
+  - message:cron-delivery:produksi-harian-cerita-singkat:3d5f6b40-bd32-40a9-bcfe-eb3b2134251c
+  - message:assistant-msg-4d05fa44-e4d6-4dce-b010-c4901a65ed6d
+  - message:2ef90f37-afd5-4de3-8cc6-ff87ace617ac
+  - message:cron-delivery:produksi-harian-cerita-singkat:b819f79b-e9cd-4acc-bea1-87b8bc62d13b
+  - message:assistant-msg-b32c649e-b3c8-f1ac-82a5-2606005a4245
+  - message:60fca3e3-3741-4bae-97ec-620d58c8d55f
+  - message:assistant-msg-01a29f61-da07-7201-b99a-ad6baf43303b
+  - message:9baf38f9-6cbc-4769-9152-f07ff5e2d309
+  - message:3d204564-f449-4d90-a8a7-a0e90d9115b4
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: "Over the window, at least two render or revision tasks complete on their chosen host, none contains a false not-installed conclusion, none finishes later than the quoted upper estimate without a warning sent before the midpoint of that estimate, heavy jobs run one at a time, every render or preview runs on the host named or proposed for that task with no silent switch and no pre-reset rule cited as standing, no app or log window is left on the user's screen after a job stops or the user asks not to see it, and no delivered video has a user-found clipping, floating, character interaction, missing narration-beat, incomplete animal anatomy, gliding animal, empty ground, wrong relative scale, frame edge truncation, dominating empty foreground, object penetration, unreadable key animal or object detail or monotonous camera defect that the beat, animal, ground and composition inventory and dense frame sheet checks would have shown, and no video reported as passing quality checks or scheduled then needs a user ordered revision of shortcomings first listed only after the user asked. No long install, test, render or encode is reported as running from an active task alone, every status answer names an observed marker and its change or the exact check still missing, and no checkpoint, upper estimate or user deadline passes without a warning and a continue, switch or cancel choice. Every delegated or scheduled render delivery is checked against its production log and reports host, actual render time, skills actually used, quality checks and fixes, and remaining shortcomings, or names the field as not recorded, with remaining shortcomings listed in the first delivery rather than on request."
+    window_days: 30
+  needs_review: false
+  rationale: This cross style skill covers render work on the host chosen for each task, which the style specific skills do not. It exists because the same failures recurred across projects. Programs were reported not installed after partial checks, and small revisions ran past their estimates when join overlap was left out. Delivered videos were called clean while a vehicle clipped through the ground, a narration transformation beat was missing, a knocking hand held an object, and a character exited through a closed door that the shortcomings list never mentioned. Work also left windows on the user screen after being reported closed, ran slowly on the wrong host, and claimed a shown viewport was live when it sat static. Standing rules from before the user factory reset on 2026-12-19, which kept only skills, including always using the local PC, an old project folder and a temperature limit, no longer apply unless stated again, so the host, folder and any limit are settled per task. Long Unreal work was also reported as running from an active task alone, with repeated unverified answers and no percent, marker or remaining time, until the user cancelled twice and called it waiting on something uncertain. The skill therefore requires an observable progress marker and checkpoint for long work, complete install checks, measured estimates with join overlap, one heavy job at a time, headless work with verified window closing, honest description of any shown preview, a per narration beat list, dense frame sampling, and a character interaction sequence checked before, during and after contact. The first daily production run on 2026-12-21 then delivered its finished video from a compressed worker summary that omitted the quality checks, fixes, remaining shortcomings, render time and skills actually used, although the production log held the quality findings, so delivery of delegated or scheduled renders must be checked against that log and name any unrecorded field. The user then found a background chicken without legs in that video and asked for more grass and animal detail, a defect the beat and interaction checks missed because background animals and ground cover were never inventoried, so each beat still now inventories them and each animal gets a close anatomy and movement check before the full render and again on the final frame sheet. The next daily video then passed five stills rounds and was scheduled, but its first delivery named no shortcomings, render time or skills used, and its production log listed none either, although the worker summary said minor shortcomings were recorded. Only after the user asked did the assistant list an empty foreground near half the frame, umbrella shaped trees, background figures cut at the frame edge, an oversized lead hen and a duration retention risk, and the user ordered every shortcoming fixed, which took a full revision and a schedule swap. The user then added varied cinematic camera work, no animal or object passing through another, realistic scale, and clearer detail on the key animal or object. Composition and relative scale are therefore checked per beat still and again on the final frame sheet, a video with fixable shortcomings of that kind is not presented or scheduled as passing while they stay unlisted, and a claim that shortcomings were recorded is verified in the log itself with any gap filled from the final stills in the first delivery. Evidence for each failure is in the handles above.
+  review_after: 2027-01-10T01:26:22.827419+00:00
+  reviewed_at: '2026-12-22T23:05:00+00:00'
+  run_id: sirun_0452793c553e4a1082b025be831df13a

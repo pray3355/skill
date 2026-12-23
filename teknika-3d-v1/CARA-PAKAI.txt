@@ -1,0 +1,19 @@
+SKILL TEKNIKA 3D (video penjelasan teknik 3D, dibelah di depan mata), cara pakai
+
+A) Sudah punya VO + naskah:
+   Lampirkan file VO (mp3/wav) + naskah (txt), lalu ketik:  /teknika-3d-v1
+   Claude langsung membuat videonya sampai MP4 jadi.
+
+B) Baru punya topik:
+   Ketik:  /teknika-3d-v1 kenapa jalan tol nggak ambles?
+   Claude menulis naskah > kamu setujui > rekam suara atau pakai ElevenLabs > video jadi.
+
+Bisa disebut kapan saja:
+ - "suasana siang" / "suasana malam" / "suasana kabut"  (default: toska senja)
+ - "belahnya geser ke samping" / "angkat" / "tembus pandang"
+ - "kameranya lebih pelan" / "lebih dinamis"
+ - "tanpa caption"   - "60 fps"   - "versi 16:9"
+ - revisi: "detik 0:12 labelnya kecilkan", "bagian banjir pakai vertigo"
+
+Hasil: folder proyek berisi out/<judul>-vN.mp4, TREATMENT.md (fakta & rencana shot).
+Butuh: Node 20+, FFmpeg, Python 3 (numpy, scipy, pillow, faster-whisper), sebaiknya GPU.

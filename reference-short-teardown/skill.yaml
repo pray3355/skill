@@ -1,0 +1,5 @@
+name: "reference_short_teardown"
+title: "Reference Short Teardown"
+description: "Breaks a reference short (TikTok, Reels, Shorts) down into measured style numbers (pace, captions, camera, beat structure, audio) and a list of what may be borrowed from its format."
+category: "Work and knowledge"
+include_in_prompt: true

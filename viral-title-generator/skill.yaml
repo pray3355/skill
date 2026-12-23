@@ -1,0 +1,5 @@
+name: "viral-title-generator"
+title: "Viral Title Generator"
+description: "Generate 10 viral video titles across 7 named psychological formulas, each tagged with formula, clickbait risk, and best platform, plus a top 2 for A/B testing."
+category: "Creation"
+include_in_prompt: true

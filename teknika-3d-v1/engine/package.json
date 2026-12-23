@@ -1,0 +1,35 @@
+{
+  "name": "teknika-3d-project",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Proyek video TEKNIKA 3D (penjelasan teknik 3D, dibuat oleh skill teknika-3d)",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "vo": "python tools/vo.py",
+    "align": "python tools/align.py",
+    "words": "python tools/words.py",
+    "sfx": "python tools/sfx.py public/sfx",
+    "score": "python tools/score.py",
+    "stills": "node tools/stills.mjs",
+    "render": "node tools/render.mjs",
+    "qc": "python tools/qc.py"
+  },
+  "dependencies": {
+    "@fontsource/sora": "^5.1.0",
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.539",
+    "@remotion/cli": "4.0.539",
+    "@remotion/renderer": "4.0.539",
+    "@remotion/three": "4.0.539",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.539",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/three": "0.186.0",
+    "typescript": "5.9.3"
+  }
+}

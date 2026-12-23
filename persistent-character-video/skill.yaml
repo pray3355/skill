@@ -1,0 +1,25 @@
+name: persistent_character_video
+title: Persistent Character for Serial Video
+description: Build a recurring character from a reference photo into a verified shared module and reference sheet before rendering serial videos, so the same character stays faithful across episodes.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:7385af71-e289-4a29-83af-99fa8594280d
+  - message:assistant-msg-7f590540-bcf2-4312-9ea4-712b173b30fe
+  - message:assistant-msg-c53ff5ca-3e4d-473c-1354-35c2307a0edf
+  - message:f7691900-fe4a-417e-bdf9-e2a92b46ffdc
+  - message:e1bc4ae5-e804-4131-812d-786920512226
+  - message:50b63776-3ae0-42d8-808b-0ccd599847b3
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, serial video character tasks that load this skill reach user approval of the reference sheet before episode render and complete without a user correction on character fidelity.
+    window_days: 30
+  needs_review: false
+  rationale: 'Two character builds in the evidence window failed on visual fidelity. The user rejected thin stickman visuals and asked for filled characters large in frame (message:f7691900-fe4a-417e-bdf9-e2a92b46ffdc, message:e1bc4ae5-e804-4131-812d-786920512226), and approved only after the rebuild (message:50b63776-3ae0-42d8-808b-0ccd599847b3). The Edho build then reused the old stickman skeleton with new head and colors, leaving a block torso, parallel block legs, spike-crown hair, and thumbs up and watch on the wrong sides, which the user caught (message:7385af71-e289-4a29-83af-99fa8594280d, message:assistant-msg-7f590540-bcf2-4312-9ea4-712b173b30fe). A hairline that covered the eyebrows was self-caught only after a frame check (message:assistant-msg-c53ff5ca-3e4d-473c-1354-35c2307a0edf), and the alignment synthesis records the same lesson: verify the full character against the reference photo before rendering. Skill search found no existing skill covering a persistent character bible, shared module, and pre-render reference sheet verification, and the motion graphic skill covers timing and rendering rather than character fidelity. This new managed skill makes the redraw, the feature by feature comparison, and the approval gate before episode render the required method, which directly removes the mechanism that produced both failures.'
+  review_after: 2027-01-02T00:57:21.476545+00:00
+  reviewed_at: 2026-12-03T00:57:21.476545+00:00
+  run_id: sirun_d0996acddd06443eb3df39319db2b6f5

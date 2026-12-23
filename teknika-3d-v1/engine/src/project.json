@@ -1,0 +1,17 @@
+{
+  "title": "Contoh Tanggul",
+  "slug": "contoh-tanggul",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 0,
+  "voice": null,
+  "music": null,
+  "sfxGain": 0.35,
+  "look": "toska",
+  "captions": true,
+  "post": true,
+  "grain": true,
+  "needsStoryboard": true,
+  "needsSound": true
+}
