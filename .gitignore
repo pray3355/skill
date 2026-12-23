@@ -1,17 +1,17 @@
-# Hasil render dan frame sementara
-frames/
-*.mp4
-*.mov
-*.wav
-*.mp3
-
-# Dependensi dan cache
+.venv/
+venv/
 node_modules/
-.cache/
 __pycache__/
-
-# Sistem operasi/editor
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+*.pyc
+.cache/
+dist/
+build/
+out/
+output/
+renders/
+frames/
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+.env
+.env.*
+!.env.example

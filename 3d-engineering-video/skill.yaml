@@ -1,0 +1,5 @@
+name: "3d_engineering_video"
+title: "3D Engineering Video"
+description: "Makes a short vertical 3D video that explains how a machine or engineered system works (Blender code, AI narration, word-by-word captions) from a script, a topic, or a reference video."
+category: "Work and knowledge"
+include_in_prompt: true
